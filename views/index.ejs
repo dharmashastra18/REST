@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%for(task of tasks){%>
+        <div>
+            <h3>title:<%=task.title%> &nbsp; description:<%=task.description%> &nbsp; priority:<%=task.priority%></h3>
+            <form action="http://localhost:3000/<%=task.id%>?_method=DELETE" method="post"><button>Delete</button></form>
+            <form action="http://localhost:3000/<%=task.id%>/edit?_method=PUT" method="post"><button>update</button></form>
+            <br>
+        </div>
+        
+    <%}%>
+
+    <form action="/new"><button>Add new task</button></form>
+    
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+<form action="http://localhost:3000/<%=task.id%>?_method=PUT" method="post">
+    <input type="text" placeholder="title" name="title" <%=task.title%>">
+    <input type="text" placeholder="description(optional)" name="description" value="<%=task.description%>">
+    <input type="text" placeholder="priority" name ="priority" value="<%=task.priority%>">
+    <button>Submit</button>
+</form>
